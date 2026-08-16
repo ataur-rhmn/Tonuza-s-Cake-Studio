@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff6f91" />
+  <meta name="description" content="Toniza's Cake Studio — homemade cakes baked with love, premium ingredients and custom designs." />
+  <title>Toniza's Cake Studio | Homemade Cakes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+  <div class="smoke smoke-a"></div>
+  <div class="smoke smoke-b"></div>
+  <div class="smoke smoke-c"></div>
+
+  <header class="nav-wrap">
+    <nav class="navbar container">
+      <a class="brand" href="#home" aria-label="Toniza's Cake Studio home">
+        <span class="brand-mark"><img src="assets/logo.jpg" alt="Toniza's Cake Studio logo"></span>
+        <span class="brand-text"><strong>Toniza's</strong><small>CAKE STUDIO</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      <div class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#cakes">Cakes</a>
+        <a href="#about">About</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+          🛒 <span>Cart</span><b id="cartCount">0</b>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">♡ HOMEMADE • PREMIUM • HANDCRAFTED</span>
+        <h1>Sweet moments,<br><em>baked with love.</em></h1>
+        <p>Beautiful homemade cakes for birthdays, anniversaries, weddings and all the little celebrations that deserve something extra special.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cakes">Explore Cakes <span>↗</span></a>
+          <a class="btn btn-ghost" href="#custom">Custom Cake</a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>100%</strong><span>Freshly Baked</span></div>
+          <div><strong>Premium</strong><span>Ingredients</span></div>
+          <div><strong>Made</strong><span>With Love ♡</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-card glass">
+          <img src="assets/hero-banner.png" alt="Toniza's Cake Studio handmade cakes">
+        </div>
+        <div class="floating-note note-one">Freshly baked ✦</div>
+        <div class="floating-note note-two">Made with love ♡</div>
+        <div class="floating-heart">♥</div>
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>♡ Freshly Baked</span><i>✦</i><span>Premium Ingredients</span><i>✦</i><span>Custom Cakes</span><i>✦</i><span>Safe & On-Time Delivery</span><i>✦</i><span>Made With Love</span><i>✦</i>
+        <span>♡ Freshly Baked</span><i>✦</i><span>Premium Ingredients</span><i>✦</i><span>Custom Cakes</span><i>✦</i><span>Safe & On-Time Delivery</span><i>✦</i><span>Made With Love</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="section container" id="cakes">
+      <div class="section-heading">
+        <span class="eyebrow">OUR SWEET COLLECTION</span>
+        <h2>Cakes made to <em>steal hearts.</em></h2>
+        <p>Pick your favorite, add it to the cart and send your order directly to us on WhatsApp.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Cake categories">
+        <button class="filter active" data-filter="all">All Cakes</button>
+        <button class="filter" data-filter="signature">Signature</button>
+        <button class="filter" data-filter="chocolate">Chocolate</button>
+        <button class="filter" data-filter="mini">Mini & Cupcake</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="cake-card" data-category="signature" data-id="pink-love" data-name="Pink Love Celebration Cake" data-price="1450">
+          <div class="cake-visual"><span class="badge">BEST SELLER</span><img src="assets/pink-cake.jpg" alt="Pink Love Celebration Cake"></div>
+          <div class="cake-info"><div class="rating">★★★★★ <small>(24)</small></div><h3>Pink Love Celebration</h3><p>Vanilla sponge • strawberry cream • 1 kg</p><div class="cake-bottom"><strong>৳ 1,450</strong><button class="add-btn" data-add="pink-love">Add to Cart <span>＋</span></button></div></div>
+        </article>
+        <article class="cake-card" data-category="chocolate" data-id="choco-drip" data-name="Chocolate Drip Fantasy" data-price="1650">
+          <div class="cake-visual"><span class="badge dark">CHOCOLATE LOVER</span><img src="assets/chocolate-cake.jpg" alt="Chocolate Drip Fantasy Cake"></div>
+          <div class="cake-info"><div class="rating">★★★★★ <small>(31)</small></div><h3>Chocolate Drip Fantasy</h3><p>Rich chocolate • ganache drip • 1 kg</p><div class="cake-bottom"><strong>৳ 1,650</strong><button class="add-btn" data-add="choco-drip">Add to Cart <span>＋</span></button></div></div>
+        </article>
+        <article class="cake-card" data-category="mini" data-id="rose-cupcake" data-name="Rose Cream Cupcake Box" data-price="650">
+          <div class="cake-visual"><span class="badge">CUTE PICK</span><img src="assets/cupcake.jpg" alt="Rose Cream Cupcake"></div>
+          <div class="cake-info"><div class="rating">★★★★★ <small>(18)</small></div><h3>Rose Cream Cupcake Box</h3><p>Buttercream roses • box of 6</p><div class="cake-bottom"><strong>৳ 650</strong><button class="add-btn" data-add="rose-cupcake">Add to Cart <span>＋</span></button></div></div>
+        </article>
+        <article class="cake-card" data-category="chocolate" data-id="fudge-slice" data-name="Fudge Cake Slice Box" data-price="520">
+          <div class="cake-visual"><span class="badge">NEW</span><img src="assets/cake-slice.jpg" alt="Chocolate Fudge Cake Slice"></div>
+          <div class="cake-info"><div class="rating">★★★★★ <small>(12)</small></div><h3>Fudge Cake Slice Box</h3><p>Moist chocolate layers • box of 4 slices</p><div class="cake-bottom"><strong>৳ 520</strong><button class="add-btn" data-add="fudge-slice">Add to Cart <span>＋</span></button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about container" id="about">
+      <div class="about-image glass"><img src="assets/logo.jpg" alt="Toniza's Cake Studio logo art"></div>
+      <div class="about-copy">
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h2>From our oven to <em>your happiest moments.</em></h2>
+        <p>Toniza's Cake Studio is a homemade cake brand built around one simple idea: every celebration deserves a cake that feels personal. We bake in small batches, focus on fresh ingredients and finish every cake by hand.</p>
+        <div class="about-points"><div><span>01</span><strong>Handcrafted</strong><small>Every detail finished by hand.</small></div><div><span>02</span><strong>Fresh Daily</strong><small>Made fresh for your order.</small></div><div><span>03</span><strong>Custom Love</strong><small>Colors, flavors & themes.</small></div></div>
+        <a class="text-link" href="#custom">Create your custom cake →</a>
+      </div>
+    </section>
+
+    <section class="why-section" id="why">
+      <div class="container">
+        <div class="section-heading centered"><span class="eyebrow">WHY TONIZA'S?</span><h2>The sweet little details <em>matter.</em></h2></div>
+        <div class="feature-grid">
+          <div class="feature-card"><div class="feature-icon">♡</div><h3>Made with Love</h3><p>Every cake gets the care and attention you'd expect from a homemade bakery.</p></div>
+          <div class="feature-card"><div class="feature-icon">✧</div><h3>Premium Ingredients</h3><p>Quality ingredients for a richer, softer and more delicious bite.</p></div>
+          <div class="feature-card"><div class="feature-icon">♧</div><h3>Custom Designs</h3><p>Your theme, colors, message and size — made to match your moment.</p></div>
+          <div class="feature-card"><div class="feature-icon">♡</div><h3>Safe Delivery</h3><p>Carefully packed so your cake arrives looking as lovely as when it left us.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="custom container" id="custom">
+      <div class="custom-inner">
+        <div><span class="eyebrow">YOUR IDEA, OUR CAKE</span><h2>Dream it. <em>We'll bake it.</em></h2><p>Tell us the flavor, size, colors, theme and delivery date. We'll turn your idea into a cake made just for you.</p></div>
+        <button class="btn btn-light" id="customOrderBtn">Order a Custom Cake ↗</button>
+      </div>
+    </section>
+
+    <section class="section reviews container" id="reviews">
+      <div class="section-heading"><span class="eyebrow">LOVED BY SWEET PEOPLE</span><h2>Little words from <em>happy hearts.</em></h2></div>
+      <div class="review-grid">
+        <blockquote><div class="quote-stars">★★★★★</div><p>“The cake looked exactly like the reference I sent. Soft, fresh and so pretty!”</p><footer>— Nusrat A.</footer></blockquote>
+        <blockquote><div class="quote-stars">★★★★★</div><p>“The chocolate cake was honestly amazing. Everyone at the party asked where it came from.”</p><footer>— Rafi T.</footer></blockquote>
+        <blockquote><div class="quote-stars">★★★★★</div><p>“Beautiful presentation and very caring service. Definitely ordering again.”</p><footer>— Mahi S.</footer></blockquote>
+      </div>
+    </section>
+
+    <section class="instagram-strip container">
+      <div><span class="eyebrow">FOLLOW THE SWEETNESS</span><h2>@tonuzas.cake.studio</h2><p>Behind the scenes, new designs & cake drops.</p></div>
+      <a class="btn btn-ghost" href="#home">Instagram ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><div><div class="footer-brand">Toniza's <span>CAKE STUDIO</span></div><p>Made with love, baked for you ♡</p></div><div class="footer-links"><a href="#cakes">Menu</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#custom">Custom Cake</a></div><p class="copy">© 2026 Toniza's Cake Studio</p></div></footer>
+
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel">
+      <div class="cart-head"><div><span class="eyebrow">YOUR SWEET ORDER</span><h3>Your Cart</h3></div><button class="close-btn" id="closeCart">×</button></div>
+      <div class="cart-items" id="cartItems"><div class="empty-cart">Your cart is feeling a little too empty. Add a cake ♡</div></div>
+      <div class="cart-foot"><div class="subtotal"><span>Subtotal</span><strong id="cartTotal">৳ 0</strong></div><button class="btn btn-primary full" id="checkoutBtn">Order on WhatsApp ↗</button><small>Delivery charge can be confirmed after your address.</small></div>
+    </aside>
+  </div>
+
+  <div class="modal" id="orderModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-card"><button class="close-btn modal-close" data-close-modal>×</button><span class="eyebrow">CUSTOM CAKE REQUEST</span><h2>Let's make your dream cake ♡</h2><form id="customForm"><label>Your name<input required name="name" placeholder="Your name"></label><label>Phone number<input required name="phone" placeholder="01XXXXXXXXX"></label><label>What would you like?<textarea required name="details" rows="4" placeholder="Flavor, size, theme, color, message..."></textarea></label><label>Preferred date<input required type="date" name="date"></label><button class="btn btn-primary full" type="submit">Send Request on WhatsApp ↗</button></form></div></div>
+
+  <div class="toast" id="toast">Added to your sweet cart ♡</div>
+  <script src="script.js"></script>
+</body>
+</html>
